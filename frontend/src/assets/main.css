@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto+Mono:wght@400;600&display=swap');
+
+/* Fuente general */
+body, .v-application {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    background-color: #111217 !important;
+    color: #ccccdc !important;
+}
+
+/* Números y métricas en formato Monospace (tipo Grafana) */
+.metric-value {
+    font-family: 'Roboto Mono', monospace;
+    font-weight: 600;
+}
+
+/* Tarjetas y paneles */
+.v-card {
+    background-color: #181b1f !important;
+    border: 1px solid #2c323d !important;
+    border-radius: 4px !important; /* Esquinas poco redondeadas, más técnico */
+    box-shadow: none !important;  /* Grafana prefiere bordes finos antes que sombras */
+}
+
+/* Modales / Diálogos */
+.v-overlay__content .v-card {
+    border: 1px solid #343a46 !important;
+}
+
+/* Inputs / Campos de texto estilo oscuro */
+.v-field {
+    background-color: #0b0c0e !important;
+    border-radius: 4px !important;
+}
+
+.v-field--variant-outlined .v-field__outline__start,
+.v-field--variant-outlined .v-field__outline__end {
+    border-color: #2c323d !important;
+}
+
+/* Scrollbar fina y oscura */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: #111217;
+}
+::-webkit-scrollbar-thumb {
+    background: #2c323d;
+    border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #464e5e;
+}
