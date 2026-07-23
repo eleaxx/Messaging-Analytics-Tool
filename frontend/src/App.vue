@@ -1,11 +1,7 @@
-<script setup>
-
-</script>
-
 <template>
-
+  <MainLayout />
 </template>
 
-<style scoped>
-
-</style>
+<script setup>
+import MainLayout from './components/layout/MainLayout.vue'
+</script>
